@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roberto Morales Ponce · Applied Mathematics</title>
+  <meta name="description" content="Roberto Morales Ponce, postdoctoral researcher at the University of Deusto in Bilbao. Research, publications, code and writing on PDE control, inverse problems and machine learning.">
+  <meta name="theme-color" content="#fcfbf8">
+  <meta name="author" content="Roberto Alejandro Morales Ponce">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Roberto Alejandro Morales Ponce",
+    "alternateName": "Roberto Morales",
+    "jobTitle": "Postdoctoral Researcher",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Deusto"},
+    "knowsAbout": ["Partial differential equations", "Control theory", "Inverse problems", "Machine learning"],
+    "sameAs": [
+      "https://cmc.deusto.eus/roberto-morales/",
+      "https://orcid.org/0000-0003-1193-7803",
+      "https://scholar.google.com/citations?user=Jbykd5gAAAAJ",
+      "https://github.com/robertomoralesp"
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><defs><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="M3 6l9 7 9-7"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+<symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M.2 9.3 12 3l11.8 6.3L12 15.6zM5 13l7 3.8 7-3.8v4.1c-4.1 3.3-9.9 3.3-14 0z"/><path d="M22 10v7" stroke-width="1.5"/></symbol>
+<symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11.25" fill="currentColor" stroke="none"/><g stroke="var(--bg)" stroke-width="1.6"><path d="M7.5 10.1V17m3.55-9h2.5a4.5 4.5 0 0 1 0 9h-2.5Z"/><circle cx="7.5" cy="7.2" r=".3"/></g></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.3-5.24-1.28-5.24-5.7 0-1.26.44-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04a4.44 4.44 0 0 1 1.18 3.09c0 4.43-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.16c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+</defs></svg>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#about" aria-label="Roberto Morales, home"><img src="assets/mark.svg" alt="" width="45" height="40">Roberto Morales</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#academic">Talks &amp; teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn cv" href="assets/Roberto-Morales-CV.pdf" download="Roberto-Morales-CV.pdf" aria-label="Download my CV (PDF)">CV <svg class="icon download" aria-hidden="true"><use href="#i-download"/></svg></a>
+    <button class="toggle" aria-expanded="false" aria-label="Navigation menu" aria-controls="nav"><svg class="icon menu" aria-hidden="true"><use href="#i-menu"/></svg> <svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section id="about" aria-labelledby="name">
+    <div class="wrap intro">
+      <div class="bio">
+        <p class="eyebrow">Postdoctoral researcher</p>
+        <h1 id="name">Roberto<br>Morales Ponce<span>.</span></h1>
+        <p class="lead">I’m a Chilean mathematician at the <a href="https://cmc.deusto.eus/roberto-morales/">University of Deusto</a> in Bilbao, Spain. My research connects control theory, inverse problems and machine learning.</p>
+        <div class="profiles" aria-label="Contact and profiles">
+          <a class="btn email" href="mailto:roberto.morales@deusto.es"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg> Email me</a>
+          <a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=Jbykd5gAAAAJ&amp;hl=en"><svg class="icon scholar" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
+          <a aria-label="ORCID" href="https://orcid.org/0000-0003-1193-7803"><svg class="icon orcid" aria-hidden="true"><use href="#i-orcid"/></svg> ORCID</a>
+          <a aria-label="GitHub" href="https://github.com/robertomoralesp"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img class="field" src="assets/field.svg" alt="" width="1020" height="600">
+        <div class="photo"><img src="assets/roberto-morales.jpg" alt="Roberto Morales Ponce" width="1200" height="1600" fetchpriority="high"></div>
+      </div>
+    </div>
+  </section>
+  <section id="research" class="wrap block" aria-labelledby="research-title">
+    <div class="heading">
+      <h2 id="research-title">Research interests</h2>
+      <a class="textlink" href="#publications">View publications <svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></a>
+    </div>
+    <div class="fields">
+      <article>
+        <img src="assets/control.svg" alt="" width="92" height="60">
+        <h3>Control of PDEs</h3>
+        <p>How can a small intervention steer a whole system? I study partial differential equations in which the boundary has dynamics of its own.</p>
+        <a class="textlink topic" data-topic="control" href="#publications">Papers on control <svg class="icon right" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article>
+        <img src="assets/inverse.svg" alt="" width="92" height="60">
+        <h3>Inverse problems</h3>
+        <p>I study what a few measurements reveal about hidden sources and material properties, and how reliably we can recover them from noisy data.</p>
+        <a class="textlink topic" data-topic="inverse" href="#publications">Papers on inverse problems <svg class="icon right" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article>
+        <img src="assets/learning.svg" alt="" width="92" height="60">
+        <h3>Machine learning</h3>
+        <p>I investigate how models learn together when data are spread across sites, and how to explain which features influence each prediction.</p>
+        <a class="textlink topic" data-topic="learning" href="#publications">Papers on learning <svg class="icon right" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section id="publications" class="tint block" aria-labelledby="pub-title">
+    <div class="wrap">
+      <div class="heading">
+        <h2 id="pub-title">Publications &amp; preprints</h2>
+        <a class="textlink" href="https://scholar.google.com/citations?user=Jbykd5gAAAAJ&amp;hl=en">Google Scholar <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+      <div class="filters enhance">
+        <div class="tabs" role="group" aria-label="Filter papers">
+          <button data-type="all" aria-pressed="true">All</button>
+          <button data-type="published" aria-pressed="false">Published</button>
+          <button data-type="preprint" aria-pressed="false">Preprints</button>
+          <button data-type="code" aria-pressed="false">With code</button>
+        </div>
+        <label class="search"><svg class="icon search" aria-hidden="true"><use href="#i-search"/></svg> <input type="search" placeholder="Search papers" aria-label="Search by title, author, journal, topic or year" autocomplete="off"></label>
+      </div>
+      <div class="scope" hidden>
+        <span></span><button aria-label="Clear topic filter"><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <p class="sr" id="match-count" role="status"></p>
+      <div id="papers">
+        <article class="paper" data-type="preprint" data-topics="learning">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2611.37996">Mapping metabolic aging and disease-associated acceleration using an interpretable NMR-based clock</a></h3>
+            <p>A. Ibañez de Opakua et al. (including <strong>R. Morales</strong>)</p>
+            <p class="venue">Preprint · arXiv:2611.37996</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2611.37996" aria-label="arXiv for Mapping metabolic aging and disease-associated acceleration using an interpretable NMR-based clock">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="inverse learning">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2609.06511">Bi-HYCO: Bi-Objective Cooperative Learning for PDE Parameter Identification under Fragmented Observations</a></h3>
+            <p>U. Biccari, J. Chen, <strong>R. Morales</strong> and E. Zuazua</p>
+            <p class="venue">Preprint · arXiv:2609.06511</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2609.06511" aria-label="arXiv for Bi-HYCO: Bi-Objective Cooperative Learning for PDE Parameter Identification under Fragmented Observations">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="https://github.com/DeustoTech/CoDeFeL-HYCO-Bi-objective-perspective" aria-label="Code for Bi-HYCO: Bi-Objective Cooperative Learning for PDE Parameter Identification under Fragmented Observations"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg> Code</a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="learning">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2602.22882">Fair feature attribution for multi-output prediction: a Shapley-based perspective</a></h3>
+            <p>U. Biccari, A. Ibáñez de Opakua, J. M. Mato, Ó. Millet, <strong>R. Morales</strong> and E. Zuazua</p>
+            <p class="venue">Preprint · arXiv:2602.22882</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2602.22882" aria-label="arXiv for Fair feature attribution for multi-output prediction: a Shapley-based perspective">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="https://github.com/DeustoTech/CoDeFeL-SHAP-multi-output" aria-label="Code for Fair feature attribution for multi-output prediction: a Shapley-based perspective"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg> Code</a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="inverse">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.1515/jiip-2025-0034">Simultaneous reconstruction of two potentials for a nonconservative Schrödinger equation with dynamic boundary conditions</a></h3>
+            <p>H. Carrillo, A. Mercado and <strong>R. Morales</strong></p>
+            <p class="venue">Journal of Inverse and Ill-Posed Problems 34 (2), 219–240</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1515/jiip-2025-0034" aria-label="DOI for Simultaneous reconstruction of two potentials for a nonconservative Schrödinger equation with dynamic boundary conditions">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="control">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.1007/s10957-025-02881-4">Insensitizing the tangential gradient for reaction–diffusion equations with dynamic boundary conditions</a></h3>
+            <p><strong>R. Morales</strong>, M. C. Santos and N. Carreño</p>
+            <p class="venue">Journal of Optimization Theory and Applications 208, 55</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1007/s10957-025-02881-4" aria-label="DOI for Insensitizing the tangential gradient for reaction–diffusion equations with dynamic boundary conditions">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="control inverse">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2505.14795">Controllability and Inverse Problems for Hyperbolic and Dispersive Equations with Dynamic Boundary Conditions</a></h3>
+            <p>S. E. Chorfi, L. Maniar and <strong>R. Morales</strong></p>
+            <p class="venue">Forthcoming in Analysis and PDE in Latin America · ICMAM 2025</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2505.14795" aria-label="arXiv for Controllability and Inverse Problems for Hyperbolic and Dispersive Equations with Dynamic Boundary Conditions">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="inverse">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2511.07345">Identification of Source Terms in the Ginzburg-Landau Equation from Final Data</a></h3>
+            <p><strong>R. Morales</strong> and J. Ramírez-Ganga</p>
+            <p class="venue">Preprint · arXiv:2511.07345</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2511.07345" aria-label="arXiv for Identification of Source Terms in the Ginzburg-Landau Equation from Final Data">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="learning">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2511.00185">SHAP values through General Fourier Representations: Theory and Applications</a></h3>
+            <p><strong>R. Morales</strong></p>
+            <p class="venue">Preprint · arXiv:2511.00185</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2511.00185" aria-label="arXiv for SHAP values through General Fourier Representations: Theory and Applications">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="https://github.com/DeustoTech/CoDeFeL---Fourier-SHAP-values" aria-label="Code for SHAP values through General Fourier Representations: Theory and Applications"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg> Code</a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="learning">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2507.13983">A multi-objective optimization framework for decentralized learning with coordination constraints</a></h3>
+            <p><strong>R. Morales</strong> and U. Biccari</p>
+            <p class="venue">Preprint · arXiv:2507.13983</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2507.13983" aria-label="arXiv for A multi-objective optimization framework for decentralized learning with coordination constraints">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="https://github.com/DeustoTech/CoDeFeL---Decentralized-Learning" aria-label="Code for A multi-objective optimization framework for decentralized learning with coordination constraints"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg> Code</a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="inverse">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://doi.org/10.1007/s00033-025-02505-x">Identification of source terms in the Schrödinger equation with dynamic boundary conditions from final data</a></h3>
+            <p>S. E. Chorfi, A. Hasanov and <strong>R. Morales</strong></p>
+            <p class="venue">Zeitschrift für angewandte Mathematik und Physik 76, 127</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1007/s00033-025-02505-x" aria-label="DOI for Identification of source terms in the Schrödinger equation with dynamic boundary conditions from final data">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="control">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://doi.org/10.1007/s00028-025-01089-3">Local null controllability of a cubic Ginzburg–Landau equation with dynamic boundary conditions</a></h3>
+            <p>N. Carreño, A. Mercado and <strong>R. Morales</strong></p>
+            <p class="venue">Journal of Evolution Equations 25, 62</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1007/s00028-025-01089-3" aria-label="DOI for Local null controllability of a cubic Ginzburg–Landau equation with dynamic boundary conditions">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="preprint" data-topics="control">
+          <span class="year">2024</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2411.14031">Numerical null controllability of parabolic PDEs using Lagrangian methods</a></h3>
+            <p>E. Fernández-Cara, <strong>R. Morales</strong> and D. A. Souza</p>
+            <p class="venue">Preprint · arXiv:2411.14031</p>
+          </div>
+          <div class="paperlinks"><a href="https://arxiv.org/abs/2411.14031" aria-label="arXiv for Numerical null controllability of parabolic PDEs using Lagrangian methods">arXiv <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="control">
+          <span class="year">2023</span>
+          <div>
+            <h3><a href="https://doi.org/10.1137/21M1439407">Exact Controllability for a Schrödinger Equation with Dynamic Boundary Conditions</a></h3>
+            <p>A. Mercado and <strong>R. Morales</strong></p>
+            <p class="venue">SIAM Journal on Control and Optimization 61 (6), 3501–3525</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1137/21M1439407" aria-label="DOI for Exact Controllability for a Schrödinger Equation with Dynamic Boundary Conditions">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="control">
+          <span class="year">2023</span>
+          <div>
+            <h3><a href="https://doi.org/10.1016/j.jde.2023.05.014">Discrete Carleman estimates and application to controllability for a fully-discrete parabolic operator with dynamic boundary conditions</a></h3>
+            <p>R. Lecaros, <strong>R. Morales</strong>, A. Pérez and S. Zamorano</p>
+            <p class="venue">Journal of Differential Equations 365, 832–881</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1016/j.jde.2023.05.014" aria-label="DOI for Discrete Carleman estimates and application to controllability for a fully-discrete parabolic operator with dynamic boundary conditions">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="control">
+          <span class="year">2021</span>
+          <div>
+            <h3><a href="https://doi.org/10.1051/cocv/2021063">Uniform null controllability for parabolic equations with discontinuous diffusion coefficients</a></h3>
+            <p>J. Dardé, S. Ervedoza and <strong>R. Morales</strong></p>
+            <p class="venue">ESAIM: Control, Optimisation and Calculus of Variations 27</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1051/cocv/2021063" aria-label="DOI for Uniform null controllability for parabolic equations with discontinuous diffusion coefficients">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article class="paper" data-type="published" data-topics="inverse">
+          <span class="year">2018</span>
+          <div>
+            <h3><a href="https://doi.org/10.1088/1361-6420/aac6a9">Potential reconstruction for a class of hyperbolic systems from incomplete measurements</a></h3>
+            <p>N. Carreño, <strong>R. Morales</strong> and A. Osses</p>
+            <p class="venue">Inverse Problems 34 (8)</p>
+          </div>
+          <div class="paperlinks"><a href="https://doi.org/10.1088/1361-6420/aac6a9" aria-label="DOI for Potential reconstruction for a class of hyperbolic systems from incomplete measurements">DOI <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+      </div>
+      <div id="no-papers" hidden><p>No papers match these filters.</p><button class="textlink">Clear filters <svg class="icon right" aria-hidden="true"><use href="#i-right"/></svg></button></div>
+      <button class="btn secondary enhance" id="more" aria-controls="papers" aria-expanded="false">Show all papers <svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
+    </div>
+  </section>
+
+  <section id="projects" class="block wrap" aria-labelledby="project-title">
+    <div class="heading"><h2 id="project-title">Projects &amp; networks</h2></div>
+    <div class="projects">
+      <article>
+        <div class="meta">ERC Advanced Grant · 2024–2029</div>
+        <h3><a href="https://cmc.deusto.eus/codefel/">CoDeFeL <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></h3>
+        <h4>Control for Deep and Federated Learning</h4>
+        <p>I joined Enrique Zuazua’s project at Deusto in 2025 as a postdoctoral researcher. I study coordination in decentralized learning and how to explain predictions with Shapley values. In Bi-HYCO, we pair a numerical solver with a neural network to identify parameters from separate observations.</p>
+        <div class="links"><a class="textlink" href="https://github.com/DeustoTech/CoDeFeL-HYCO-Bi-objective-perspective">Bi-HYCO code <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a class="textlink" href="https://github.com/DeustoTech/CoDeFeL---Decentralized-Learning">Decentralized learning code <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      </article>
+      <article>
+        <div class="meta">PID2023-146872OB-I00 · 2024–2027</div>
+        <h3><a href="https://cmc.deusto.eus/dycmamod/">DyCMaMod <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></h3>
+        <h4>Dynamics and Control for Machine Learning and Modeling</h4>
+        <p>As a member of the research team, I work on explaining predictions from models with several outputs. In a collaboration on metabolic aging, we study which blood measurements contribute to a model’s estimate of age.</p>
+        <div class="links"><a class="textlink" href="https://arxiv.org/abs/2611.37996">Metabolic clock preprint <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a class="textlink" href="https://github.com/DeustoTech/CoDeFeL-SHAP-multi-output">Multi-output SHAP code <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      </article>
+      <article>
+        <div class="meta">COST Action CA24136 · 2025–2029</div>
+        <h3><a href="https://www.cost.eu/actions/CA24136/">InterCoML <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></h3>
+        <h4>Interactions between Control Theory and Machine Learning</h4>
+        <p>I participate in three working groups on using control theory to study learning, using learning to design controls, and combining mathematical models with data.</p>
+      </article>
+      <article>
+        <div class="meta">Basque Government · 2026–2029</div>
+        <h3><a href="https://cmc.deusto.eus/cmrg/">DeustoCMRG <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></h3>
+        <h4>Computational Mathematics Research Group</h4>
+        <p>At Deusto, I’m part of a group working on mathematical modelling and scientific computing. One application of my work here is estimating how an epidemic evolves when only part of the population can be observed.</p>
+      </article>
+    </div>
+    <details>
+      <summary>Earlier projects in Spain and Chile <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body">
+        <p><b>2023–2025 · University of Seville</b>Postdoctoral researcher at iMAT, working on control, controllability and inverse problems for PDEs (QUAL 21 005 USE).</p>
+        <p><b>2023–2024 · MATH-AmSud</b>Researcher on stabilization, control and inverse problems in PDEs at Universidad Técnica Federico Santa María, Valparaíso (22-MATH-08).</p>
+        <p><b>FONDECYT Postdoctorado 2020 · Chile</b>I led a project on inverse problems and controllability for PDEs with dynamic boundary conditions at Universidad Técnica Federico Santa María (3200830).</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="writing" class="block tint" aria-labelledby="writing-title">
+    <div class="wrap">
+      <div class="heading"><h2 id="writing-title">Writing</h2></div>
+      <div class="essays">
+        <article>
+          <img loading="lazy" src="assets/coordination.svg" alt="" width="360" height="172">
+          <div class="meta">SIAM News · 2 Nov 2026</div>
+          <h3><a href="https://www.siam.org/publications/siam-news/articles/when-averaging-is-not-enough-coordinating-distributed-learning-systems/">When Averaging Is Not Enough: Coordinating Distributed Learning Systems</a></h3>
+          <p>How can hospitals train a shared model when they serve different patients and have different priorities?</p>
+          <p class="byline">Roberto Morales</p>
+          <div class="links"><a class="textlink" href="https://www.siam.org/publications/siam-news/articles/when-averaging-is-not-enough-coordinating-distributed-learning-systems/">SIAM News <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a class="textlink" href="https://cmc.deusto.eus/codefel-a-multi-objective-view-of-decentralized-learning/">CoDeFeL blog · 11 Jun 2026 <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article>
+          <img loading="lazy" src="assets/attribution.svg" alt="" width="360" height="172">
+          <div class="meta">CoDeFeL blog · 1 Oct 2026</div>
+          <h3><a href="https://cmc.deusto.eus/one-model-many-outputs-why-shapley-explanations-refuse-to-mix/">One Model, Many Outputs: Why Shapley Explanations Refuse to Mix</a></h3>
+          <p>If one blood test informs two predictions, can we share the credit between them? We explore what the Shapley rules allow.</p>
+          <p class="byline">Umberto Biccari, Roberto Morales and Enrique Zuazua</p>
+          <div class="links"><a class="textlink" href="https://cmc.deusto.eus/one-model-many-outputs-why-shapley-explanations-refuse-to-mix/">Read on CoDeFeL <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+        <article>
+          <img loading="lazy" src="assets/cooperation.svg" alt="" width="360" height="172">
+          <div class="meta">CoDeFeL blog · 11 Sep 2026</div>
+          <h3><a href="https://cmc.deusto.eus/when-neither-model-sees-the-whole-picture-cooperative-learning-for-inverse-problems/">When Neither Model Sees the Whole Picture: Cooperative Learning for Inverse Problems</a></h3>
+          <p>A solver and a neural network see different measurements. Can comparing predictions help them identify the same material?</p>
+          <p class="byline">Umberto Biccari, Jun Chen, Roberto Morales and Enrique Zuazua</p>
+          <div class="links"><a class="textlink" href="https://cmc.deusto.eus/when-neither-model-sees-the-whole-picture-cooperative-learning-for-inverse-problems/">Read on CoDeFeL <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="academic" class="wrap block" aria-labelledby="academic-title">
+    <div class="heading">
+      <h2 id="academic-title">Talks &amp; teaching</h2>
+      <a class="textlink" href="assets/Roberto-Morales-CV.pdf" download="Roberto-Morales-CV.pdf">Full CV <svg class="icon download" aria-hidden="true"><use href="#i-download"/></svg></a>
+    </div>
+    <details open>
+      <summary>Recent talks <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body talks">
+        <p><b>Learning from Partial Observations: HYCO and Inverse Problems in Epidemiological Models</b>Benasque Science Center, Spain · Aug–Sep 2026</p>
+        <p><b>A bi-objective hybrid-cooperative framework for PDE-constrained inverse problems</b>Benasque Science Center, Spain · Aug–Sep 2026</p>
+        <p><b>When Equations Meet Data: Inverse Problems and Hybrid-Cooperative Learning</b>IKTrace Seminar, University of Deusto · 4 Jun 2026 <a href="https://cmc.deusto.eus/wp-content/uploads/IKTrace_seminar_rMoralesP_04jun2026_slides.pdf">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>A multi-objective optimization framework for decentralized learning with coordination constraints</b>Third COPI2A Meeting, Castro Urdiales · Dec 2025 <a href="https://cmc.deusto.eus/wp-content/uploads/deustoccm_copi2a_rMorales_slides_dec2025.pdf">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability on some PDEs with dynamic boundary conditions</b>DeustoCCM Seminar, Bilbao · 16 May 2025 <a href="https://cmc.deusto.eus/wp-content/uploads/DeustoCCMseminar_slides_rMorales_16may2025.pdf">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      </div>
+    </details>
+    <details>
+      <summary>Earlier slides · 2016–2024 <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body talks">
+        <p><b>Tangential gradients and insensitizing controls for reaction–diffusion equations</b>Mathematics and Decision, Rabat · 2024 <a aria-label="Slides for Mathematics and Decision, Rabat · 2024" href="https://drive.google.com/file/d/1yHp0rzBApa-jreFlD7x7TOZ-T6ppLBAB/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Carleman estimates for the Schrödinger equation with dynamic boundary conditions</b>Benasque Science Center · 2024 <a aria-label="Slides for Benasque Science Center · 2024" href="https://drive.google.com/file/d/1ziyZ6hw2eQAdDmpUtx-qXwP-2sckhGBm/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Insensitizing controls for reaction–diffusion equations with dynamic boundary conditions</b>Benasque Science Center · 2024 <a aria-label="Slides for Benasque Science Center · 2024" href="https://drive.google.com/file/d/1ukd_aqDG90eM9sxJv09SC7MmUNsKfOyC/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Inverse problems and controllability for the Schrödinger equation with dynamic boundary conditions</b>9th European Congress of Mathematics, Seville · 2024 <a aria-label="Slides for 9th European Congress of Mathematics, Seville · 2024" href="https://drive.google.com/file/d/10ulLe7ICFsrXISVvrqVVm0HXLXEkoDFG/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability results for PDEs with dynamic boundary conditions</b>University of Seville · 2023 <a aria-label="Slides for University of Seville · 2023" href="https://drive.google.com/file/d/1-gBX6OqCXjhrQRb16INh7f89fnN4Ru1s/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Exact controllability for a Schrödinger equation with dynamic boundary conditions</b>VI JIEDA, Lima · 2022 <a aria-label="Slides for VI JIEDA, Lima · 2022" href="https://drive.google.com/file/d/12LACyJeMafO2X-zFSvk9pBt0-S15YqdY/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability of the Ginzburg–Landau equation with dynamic boundary conditions</b>Jornada de la Matemática de la Zona Sur, Osorno · 2022 <a aria-label="Slides for Jornada de la Matemática de la Zona Sur, Osorno · 2022" href="https://drive.google.com/file/d/1t01I0o8pTxco5qcpQd_hZoQiaNkLvx3D/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>An inverse problem for a Schrödinger equation with dynamic boundary conditions</b>SOMACHI, Rancagua · 2021 <a aria-label="Slides for SOMACHI, Rancagua · 2021" href="https://drive.google.com/file/d/1pQ_GTHep8iciAhzVfwbEFREt-oA9-dZu/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Uniform null controllability for parabolic equations with discontinuous diffusion coefficients</b>V JIEDA, Lima · 2021 <a aria-label="Slides for V JIEDA, Lima · 2021" href="https://drive.google.com/file/d/1lpgzV2ryDpzMJZgjf6IYzFH_Sy0-Jw8b/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability results for a Schrödinger equation with dynamic boundary conditions</b>IFIP TC7, Quito · 2021 <a aria-label="Slides for IFIP TC7, Quito · 2021" href="https://drive.google.com/file/d/1C9WViYpPGcq5oWmOdDTo77j-uVLlszyB/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Uniform null controllability for parabolic equations with discontinuous diffusion coefficients</b>Universidad Técnica Federico Santa María · 2020 <a aria-label="Slides for Universidad Técnica Federico Santa María · 2020" href="https://drive.google.com/file/d/1-TdpTs0YrWd3Z6hBW-JCCfkweB5P4woB/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability of the heat equation with dynamic boundary conditions</b>French Latin-American Conference on New Trends in Applied Mathematics, Santiago · 2019 <a aria-label="Slides for French Latin-American Conference on New Trends in Applied Mathematics, Santiago · 2019" href="https://drive.google.com/file/d/1TNOwOv2z7-PFvwVxsptYoSxPkBUVR_tS/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability of the heat equation with dynamic boundary conditions</b>SOMACHI, Chile · 2018 <a aria-label="Slides for SOMACHI, Chile · 2018" href="https://drive.google.com/file/d/1gdrYh7-rF8Va9Z7SWQcCiG0lzbpNXxls/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Reconstructing potentials in hyperbolic systems from incomplete measurements</b>SOMACHI, Talca · 2017 <a aria-label="Slides for SOMACHI, Talca · 2017" href="https://drive.google.com/file/d/1Sn9Z9ytVbOCcApA-f5Fr7dS2sv3WL-qc/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Stability for an inverse problem in hyperbolic systems with missing components</b>APACHE Seminar, Institut de Mathématiques de Toulouse · 2016 <a aria-label="Slides for APACHE Seminar, Institut de Mathématiques de Toulouse · 2016" href="https://drive.google.com/file/d/1U2gtckrT9o7qoH0NKZ9VLJcEo4lLVfyF/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Controllability and inverse problems for hyperbolic and parabolic systems</b>Doctoral seminar, Universidad de Chile · 2016 <a aria-label="Slides for Doctoral seminar, Universidad de Chile · 2016" href="https://drive.google.com/file/d/1gr-JFcG-jf2Y8uajkVLL4kQfjxW2I-pK/view">Slides <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      </div>
+    </details>
+    <details>
+      <summary>Teaching &amp; student supervision <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body">
+        <p><b>University of Deusto · 2026</b>With Damián Knopoff, I co-supervised Miriam Martínez de la Herrán’s research fellowship on epidemic modelling using differential equations and neural networks. <a href="https://www.deusto.es/es/inicio/vive/actualidad/noticias/miriam-martinez-de-la-herran-estudiante-de-ingenieria-de-la-universidad-de-deusto-investiga-el-uso-de-la-ia-para-predecir-brotes-epidemicos/noticia">Deusto news <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p><b>Universidad Técnica Federico Santa María · 2021–2023</b>Numerical analysis, optimization and control, and calculus.</p>
+        <p><b>Universidad de Chile · 2018–2020</b>Ordinary differential equations, advanced calculus and applications, and differential and integral calculus.</p>
+        <p><b>Universidad Diego Portales and Universidad del Desarrollo · 2012–2019</b>Courses in calculus, linear algebra, geometry, differential equations and numerical analysis.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Academic background <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body">
+        <p><b>From Santiago to Bilbao</b>I’m from Santiago, Chile, where I earned my mathematics degree at Universidad de Santiago de Chile in 2011. I completed my PhD in Engineering Sciences, specializing in mathematical modelling, at Universidad de Chile in 2019. Axel Osses and Nicolás Carreño supervised my work on inverse problems and controllability. <a href="https://repositorio.uchile.cl/handle/2250/170914">PhD thesis <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+        <p>During my doctorate I visited the Institut de Mathématiques de Toulouse. My postdoctoral work took me to Valparaíso and Seville before I joined the Chair of Computational Mathematics at the University of Deusto in 2025.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Academic service <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+      <div class="detail-body">
+        <p><b>Organization</b>I helped organize the session on stabilization and control of PDEs in Benasque in 2024 and the minisymposium on applied control and inverse problems at IFIP TC7 in 2021.</p>
+        <p><b>Peer review</b>I have reviewed papers for the Journal of Differential Equations, the Journal of Mathematical Analysis and Applications, the Journal of Inverse and Ill-Posed Problems, Annales Polonici Mathematici, Applied Numerical Mathematics and Inverse Problems.</p>
+      </div>
+    </details>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="heading"><h2>Contact</h2><a href="#about" class="textlink">Back to top <svg class="icon up" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+    <div class="foot">
+      <div><h3>Roberto Morales Ponce</h3>
+        <p><a href="https://cmc.deusto.eus/roberto-morales/">Chair of Computational Mathematics <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><br>University of Deusto · Bilbao, Spain</p>
+      </div>
+      <div><a class="textlink" href="mailto:roberto.morales@deusto.es"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg> roberto.morales@deusto.es</a>
+        <div class="profiles"><a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=Jbykd5gAAAAJ&amp;hl=en">Google Scholar <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a aria-label="ORCID" href="https://orcid.org/0000-0003-1193-7803">ORCID <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a aria-label="GitHub" href="https://github.com/robertomoralesp">GitHub <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
